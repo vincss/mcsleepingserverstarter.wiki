@@ -1,11 +1,11 @@
 ## Requisit
 * nodejs ^14 if your using SSS from source.
+  * Warning: it doesn't work well with Node installed by NVM. For this to work, it recommended to install with your package manager.
 * SSS binary
-** Warning: it doesn't work well with Node installed by NVM. For this to work, it recommended to install with your package manager.
 * screen (install it using your package manager)
 
 ### Create two script files, one for screen and one for the server
-Both in the root of your server, in this example: /home/vincs/minecraft/server
+Both in the root of your server, in this example: /home/$USER/minecraft/server
 
 A script to start the screen with the server inside it.
 #### _start_screen.sh_
