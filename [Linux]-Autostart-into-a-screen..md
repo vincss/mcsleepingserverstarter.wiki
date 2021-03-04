@@ -49,7 +49,7 @@ crontab -e
 Add a new line pointing to your script file ( & means to detach from the process once started)
 Don't forget to point to your script / directory. 
 ``` bash
-@reboot /home/$USER/minecraft/server/start_screen.sh &
+@reboot /home/$LOGNAME/minecraft/server/start_screen.sh &
 ``` 
 
 You should be able to get back to your screen using 
