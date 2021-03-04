@@ -5,7 +5,7 @@
 * screen (install it using your package manager)
 
 ### Create two script files, one for screen and one for the server
-Both in the root of your server, in this example: /home/$USER/minecraft/server
+Both in the root of your server, in this example: /home/vincs/minecraft/server
 
 A script to start the screen with the server inside it.
 #### _start_screen.sh_
