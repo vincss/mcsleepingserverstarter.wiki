@@ -5,7 +5,7 @@
 * screen (install it using your package manager)
 
 ### Create two script files, one for screen and one for the server
-Both in the root of your server, in this example: /home/vincs/minecraft/server
+Both in the root of your server, in this example: /home/$USER/minecraft/server
 
 A script to start the screen with the server inside it.
 #### _start_screen.sh_
@@ -47,9 +47,9 @@ Add an entry to your startup using crontab
 crontab -e
 ```
 Add a new line pointing to your script file ( & means to detach from the process once started)
-Don't forget to point to your script. 
+Don't forget to point to your script / directory. 
 ``` bash
-@reboot /home/vincs/minecraft/server/start_screen.sh &
+@reboot /home/$USER/minecraft/server/start_screen.sh &
 ``` 
 
 You should be able to get back to your screen using 
