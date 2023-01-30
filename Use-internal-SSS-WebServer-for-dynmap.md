@@ -6,7 +6,7 @@ You will need to tweak your configuration :
 - [Dynmap] Change your configuration (plugins/dynmap/configuration.txt) Do Step 1 & Step 2 of [External-Webserver-Basics](https://github.com/webbukkit/dynmap/wiki/External-Webserver-Basics) 
    - ⚠️ Attention ⚠️
 Chat will not work when hosted by mcsleepingserverstarter. 
-You change change your configuration file (plugins/dynmap/configuration.txt) under JsonFileClientUpdateComponent section.
+You can change your configuration file (plugins/dynmap/configuration.txt) under JsonFileClientUpdateComponent section to disable it.
 ```yaml
 allowwebchat: false
 ```
