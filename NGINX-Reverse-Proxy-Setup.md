@@ -7,11 +7,8 @@ server {
     # ...extra config here
 
     location / {
-        resolver 127.0.0.11;
         proxy_pass http://localhost:12345; # Assuming you are hosting it locally, with 12345 set as your web GUI port
-        proxy_http_version 1.1;
-        proxy_intercept_errors on;
-        proxy_set_header Host $host;
+        # ...any extra proxy settings here
     }
 }
 ```
@@ -25,11 +22,8 @@ server {
     # ...extra config here
 
     location /games/minecraft/ {
-        resolver 127.0.0.11;
         proxy_pass http://localhost:12345; # Assuming you are hosting it locally, with 12345 set as your web GUI port
-        proxy_http_version 1.1;
-        proxy_intercept_errors on;
-        proxy_set_header Host $host;
+        # ...any extra proxy settings here
     }
 }
 ```
