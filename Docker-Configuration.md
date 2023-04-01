@@ -1,3 +1,13 @@
+## `sleepingSettings.yml` values
+
+You will need to set the following values in your `sleepingSettings.yml` for your docker container to work correctly:
+```yml
+minecraftWorkingDirectory: /minecraft
+serverPort: 25565 # must be the same port that you exposed in the compose / cli options
+bedrockPort: 19132 # specify only if you want bedrock - must be the same port that you exposed in the compose / cli options
+webPort: 8080 # specify only if you want the Web GUI - must be the same port that you exposed in the compose / cli options
+```
+
 ## Docker Usage
 
 ### docker-compose (recommended)
@@ -16,11 +26,12 @@ services:
       - "25565:25565" # Java port
       - "8080:8080" # Web GUI port
     environment:
-      - TZ=Etc/UTC
+      - TZ=Etc/UTC # Change to your timezone so that the log timestamps are correct
     volumes:
       - "/path/to/minecraft/server:/minecraft"
       - "/path/to/sleepingSettings.yml:/sleepingSettings.yml"
 ```
+Once the container is started via `docker-compose up -d`, you can view the logs and execute commands within the server (when online) by running: `CONTAINER=$(docker-compose ps -q mcsleepingserverstarter); docker logs $CONTAINER; docker attach --sig-proxy=false $CONTAINER`
 
 ### docker cli
 
@@ -35,14 +46,4 @@ docker run -d \
   -v /path/to/sleepingSettings.yml:/sleepingSettings.yml \
   --restart unless-stopped \
   ghcr.io/vincss/mcsleepingserverstarter:latest
-```
-
-## `sleepingSettings.yml` values
-
-You will need to set the following values in your `sleepingSettings.yml` for it to work correctly with docker:
-```yml
-minecraftWorkingDirectory: /minecraft
-serverPort: 25565 # must be the same port that you exposed in the compose / cli options
-bedrockPort: 19132 # specify only if you want bedrock - must be the same port that you exposed in the compose / cli options
-webPort: 8080 # specify only if you want the Web GUI - must be the same port that you exposed in the compose / cli options
 ```
