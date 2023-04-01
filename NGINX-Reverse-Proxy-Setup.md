@@ -13,7 +13,7 @@ server {
 }
 ```
 
-You can also host it at a sub directory, so that you can host multiple different things on the same domain:
+You can also host it at a subdirectory, so that you can host multiple different services on the same domain:
 
 ```
 server {
