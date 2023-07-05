@@ -27,6 +27,7 @@ services:
       - "8080:8080" # Web GUI port
     environment:
       - TZ=Etc/UTC # Change to your timezone so that the log timestamps are correct
+      - DISABLE_FILE_LOGS=true # Disable the file logger
     volumes:
       - "/path/to/minecraft/server:/minecraft"
       - "/path/to/sleepingSettings.yml:/sleepingSettings.yml"
