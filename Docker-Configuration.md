@@ -10,7 +10,7 @@ webPort: 8080 # specify only if you want the Web GUI - must be the same port tha
 
 ## Docker Usage
 
-### docker-compose (recommended)
+### docker compose (recommended)
 
 ```yml
 version: '3.5'
@@ -32,7 +32,7 @@ services:
       - "/path/to/minecraft/server:/minecraft"
       - "/path/to/sleepingSettings.yml:/sleepingSettings.yml"
 ```
-Once the container is started via `docker-compose up -d`, you can view the logs and execute commands within the server (when online) by running: `CONTAINER=$(docker-compose ps -q mcsleepingserverstarter); docker logs $CONTAINER; docker attach --sig-proxy=false $CONTAINER`
+Once the container is started via `docker compose up -d`, you can view the logs and execute commands within the server (when online) by running: `CONTAINER=$(docker compose ps -q mcsleepingserverstarter); docker logs $CONTAINER; docker attach --sig-proxy=false $CONTAINER`
 
 ### docker cli
 
