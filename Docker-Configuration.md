@@ -22,9 +22,9 @@ services:
     tty: true
     stdin_open: true
     ports:
-      - "19132:19132" # Bedrock port
-      - "25565:25565" # Java port
-      - "8080:8080" # Web GUI port
+      - 19132:19132/udp # Bedrock port (udp must be specified!)
+      - 25565:25565 # Java port
+      - 8080:8080 # Web GUI port
     environment:
       - TZ=Etc/UTC # Change to your timezone so that the log timestamps are correct
       - DISABLE_FILE_LOGS=true # Disable the file logger
